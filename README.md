@@ -3,7 +3,7 @@
 <img width="1001" height="82" alt="image" src="https://github.com/user-attachments/assets/65df6b8a-91c6-4ccc-a040-7ff432363480" />
 <img width="523" height="83" alt="image" src="https://github.com/user-attachments/assets/23a15bbe-285b-4094-bc04-8799771de5d5" />
 # partie 2
-Développement du Web Service PHP 8
+# Développement du Web Service PHP 8
 <img width="1199" height="631" alt="image" src="https://github.com/user-attachments/assets/03a10fc9-d2da-43e6-91af-8716f68ca281" />
 <img width="372" height="386" alt="image" src="https://github.com/user-attachments/assets/fc509e59-39ee-4c9a-9eae-4a9c3404b08a" />
 # Classe de connexion PDO
